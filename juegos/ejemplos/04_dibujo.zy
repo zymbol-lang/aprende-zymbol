@@ -81,7 +81,7 @@ pintar_delta(cuerpo, cola_vieja) {
         // El gusano arranca en horizontal, la cabeza en el índice 1.
         cuerpo = []
         @ n : 1..LARGO {
-            cuerpo = cuerpo $+ (filas / 2, cols / 2 - n + 1)
+            cuerpo = cuerpo $+ (filas /! 2, cols /! 2 - n + 1)
         }
 
         completo = #1        // se empieza en el modo malo, a propósito

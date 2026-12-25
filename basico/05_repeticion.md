@@ -198,6 +198,8 @@ Se lee: *"En caso de que i sea par, sáltate esta vuelta. De lo contrario, mués
 
 > `%` es el operador **módulo** — devuelve el resto de una división. Si `i % 2` es `0`, el número es par.
 
+> Zymbol tiene **dos divisiones**. `/` da el resultado con sus decimales: `7 / 2` es `3.5`. `/!` es la división **entera**, la de repartir cosas que no se parten: `7 /! 2` es `3`, y lo que sobra es justo `7 % 2`. Usa `/!` cuando el resultado sea una posición de una lista o un número de vueltas.
+
 ---
 
 ## Bucle infinito

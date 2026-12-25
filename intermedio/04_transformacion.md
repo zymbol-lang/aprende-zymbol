@@ -154,7 +154,7 @@ Resultado:
 Total:      10
 Aprobados:  7
 Reprobados: 3
-Promedio:   65
+Promedio:   65.6
 ```
 
 ---

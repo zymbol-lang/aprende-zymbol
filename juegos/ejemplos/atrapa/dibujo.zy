@@ -46,7 +46,7 @@
     _centrar(filas, AN, AL) {
         ancho = txt::ancho(filas[1])
         alto  = filas$#
-        <~ (2 + (AL - alto) / 2, 2 + (AN - ancho) / 2)
+        <~ (2 + (AL - alto) /! 2, 2 + (AN - ancho) /! 2)
     }
 
     _mostrar(filas, AN, AL, color) {
@@ -61,7 +61,7 @@
     _marcador(puntos, AN) {
         insignia = idioma::marcador(puntos)
         ancho = txt::ancho(insignia)
-        col = (AN + 2 - ancho) / 2 + 1
+        col = (AN + 2 - ancho) /! 2 + 1
 
         // Repintar antes un tramo de borde más ancho que la
         // insignia: cuando el puntaje pasa de 9 a 10 la insignia

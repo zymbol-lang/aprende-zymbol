@@ -293,7 +293,7 @@ b         = 4
 ```
 
 ```
-15 / 4 = 3
+15 / 4 = 3.75
 ```
 
 Operaciones soportadas: `"+"`, `"-"`, `"*"`, `"/"`, `"%"`. Si la operación no existe, muestra un mensaje de error. Si se intenta dividir entre cero, avisa al usuario.

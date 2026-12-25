@@ -136,7 +136,7 @@ s = 2024
 
 @ cara : 1..6 {
     veces = conteo[cara]
-    barra = "█" $* (veces / 25)
+    barra = "█" $* (veces /! 25)
     >> "  {cara} │ {barra} {veces}" ¶
 }
 

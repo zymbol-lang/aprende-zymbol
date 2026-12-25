@@ -228,8 +228,8 @@ Un programa mínimo que usa los seis operadores: mide la terminal, dibuja un mar
         i++
     }
 
-    f = filas / 2
-    c = cols / 2
+    f = filas /! 2
+    c = cols /! 2
 
     @:juego {
         <<|? tecla

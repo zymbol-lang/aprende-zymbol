@@ -56,7 +56,7 @@ calcular_metricas(entradas) {
         errores:    errores$#,
         warnings:   warns$#,
         infos:      infos$#,
-        tasa_error: errores$# * 100 / total
+        tasa_error: errores$# * 100 /! total
     )
 }
 

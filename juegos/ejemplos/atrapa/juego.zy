@@ -45,7 +45,7 @@
                 retardo = d::menu(AN, AL)
 
                 @:main {
-                    cesta  = AN / 2
+                    cesta  = AN /! 2
                     piezas = []
                     puntos = 0
                     vidas  = 3

@@ -22,7 +22,7 @@ figura = #(centro: pos, radio: 5, color: "azul")
 
 // Función que devuelve tupla
 division(a, b) {
-    <~ #(cociente: a / b, resto: a % b)
+    <~ #(cociente: a /! b, resto: a % b)
 }
 
 r = division(17, 5)

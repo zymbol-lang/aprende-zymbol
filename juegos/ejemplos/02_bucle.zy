@@ -104,8 +104,8 @@ tablero(filas, cols, ronda, aciertos) {
                     }
 
                     // (4) dibujar: solo la barra de tiempo cambia
-                    >>~ (filas - 1, 2, 0, DIANA) > ("█" $* (restante / 2))
-                    >>~ (filas - 1, 2 + restante / 2, 0, MARCO) > "──────────────────────"
+                    >>~ (filas - 1, 2, 0, DIANA) > ("█" $* (restante /! 2))
+                    >>~ (filas - 1, 2 + restante /! 2, 0, MARCO) > "──────────────────────"
 
                     // (5) dormir
                     @~ 50
@@ -117,8 +117,8 @@ tablero(filas, cols, ronda, aciertos) {
             total = total + aciertos
 
             >>!
-            >>~ (filas / 2,     4, 1, TEXTO) > "Acertaste {aciertos} de {RONDAS}"
-            >>~ (filas / 2 + 2, 4, 0, TEXTO) > "¿otra partida?  s / n"
+            >>~ (filas /! 2,     4, 1, TEXTO) > "Acertaste {aciertos} de {RONDAS}"
+            >>~ (filas /! 2 + 2, 4, 0, TEXTO) > "¿otra partida?  s / n"
             <<| resp
             ? resp <> 's' && resp <> 'S' { @:partida! }
         }

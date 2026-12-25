@@ -102,7 +102,7 @@ Una función puede devolver múltiples valores empaquetados en una tupla:
 
 ```
 dividir(a, b) {
-    cociente  = a / b
+    cociente  = a /! b
     resto     = a % b
     <~ #(cociente: cociente, resto: resto)
 }

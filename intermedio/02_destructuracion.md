@@ -117,7 +117,7 @@ Cuando una función devuelve una tupla, la desestructuración evita crear una va
 
 ```
 dividir(a, b) {
-    <~ #(cociente: a / b, resto: a % b)
+    <~ #(cociente: a /! b, resto: a % b)
 }
 
 #(cociente: q, resto: r) = dividir(17, 5)

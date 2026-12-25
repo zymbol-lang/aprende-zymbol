@@ -38,7 +38,7 @@ contactos = [
 }
 
 // Valor de retorno de función
-division(a, b) { <~ #(cociente: a / b, resto: a % b) }
+division(a, b) { <~ #(cociente: a /! b, resto: a % b) }
 
 #(cociente: q, resto: r) = division(23, 7)
 >> ¶

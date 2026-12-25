@@ -40,8 +40,8 @@ TEXTO  := 15    // blanco
         }
 
         // La nave empieza centrada.
-        f = filas / 2
-        c = cols / 2
+        f = filas /! 2
+        c = cols /! 2
 
         @:juego {
             // Lectura NO bloqueante: si nadie pulsa nada, el bucle

@@ -80,7 +80,7 @@ Cada línea del log tiene el formato:
             errores:   errores$#,
             warnings:  warns$#,
             infos:     infos$#,
-            tasa_error: errores$# * 100 / total
+            tasa_error: errores$# * 100 /! total
         )
     }
 }

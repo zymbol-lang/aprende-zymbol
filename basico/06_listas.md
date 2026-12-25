@@ -270,7 +270,7 @@ Resultado:
 
 Calificaciones: [85, 92, 78, 96, 74, 88]
 Total de notas: 6
-Promedio:       85
+Promedio:       85.5
 Nota más baja:  74
 Nota más alta:  96
 ```
